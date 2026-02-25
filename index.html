@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOKI - Find the Perfect Freelance Services</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <span class="logo-text">KOKI</span>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#explore" class="nav-link">Explore</a></li>
+                <li><a href="#become-seller" class="nav-link">Become a Seller</a></li>
+                <li><a href="#signin" class="nav-link">Sign In</a></li>
+                <li><a href="#join" class="nav-link btn-join">Join</a></li>
+            </ul>
+            
+            <!-- Mobile Menu Button -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Find the perfect freelance services for your business</h1>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="search-input" id="searchInput" placeholder="Try 'logo design' or 'web development'...">
+                    <button class="search-btn" id="searchBtn">Search</button>
+                </div>
+            </div>
+            
+            <!-- Popular Tags -->
+            <div class="popular-tags">
+                <span class="tags-label">Popular:</span>
+                <a href="#" class="tag">Logo Design</a>
+                <a href="#" class="tag">Web Development</a>
+                <a href="#" class="tag">Video Editing</a>
+                <a href="#" class="tag">SEO</a>
+                <a href="#" class="tag">Content Writing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CATEGORIES SECTION ==================== -->
+    <section class="categories" id="explore">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore Categories</h2>
+                <p class="section-subtitle">Discover top-rated services across various categories</p>
+            </div>
+            
+            <div class="categories-grid">
+                <!-- Category Card 1 -->
+                <div class="category-card" data-category="graphic-design">
+                    <div class="category-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="category-name">Graphic Design</h3>
+                    <p class="category-count">12,500+ services</p>
+                </div>
+                
+                <!-- Category Card 2 -->
+                <div class="category-card" data-category="programming">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="category-name">Programming & Tech</h3>
+                    <p class="category-count">8,900+ services</p>
+                </div>
+                
+                <!-- Category Card 3 -->
+                <div class="category-card" data-category="marketing">
+                    <div class="category-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="category-name">Digital Marketing</h3>
+                    <p class="category-count">6,700+ services</p>
+                </div>
+                
+                <!-- Category Card 4 -->
+                <div class="category-card" data-category="writing">
+                    <div class="category-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3 class="category-name">Writing & Translation</h3>
+                    <p class="category-count">5,300+ services</p>
+                </div>
+                
+                <!-- Category Card 5 -->
+                <div class="category-card" data-category="video">
+                    <div class="category-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="category-name">Video & Animation</h3>
+                    <p class="category-count">4,800+ services</p>
+                </div>
+                
+                <!-- Category Card 6 -->
+                <div class="category-card" data-category="music">
+                    <div class="category-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3 class="category-name">Music & Audio</h3>
+                    <p class="category-count">3,200+ services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Services</h2>
+                <p class="section-subtitle">Hand-picked services from our top freelancers</p>
+            </div>
+            
+            <!-- Services Grid - Will be populated by JavaScript -->
+            <div class="services-grid" id="servicesGrid">
+                <!-- Service cards will be dynamically loaded here -->
+            </div>
+            
+            <!-- View More Button -->
+            <div class="view-more-container">
+                <button class="btn-view-more" id="viewMoreBtn">View More Services</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS SECTION ==================== -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Get your project done in 3 simple steps</p>
+            </div>
+            
+            <div class="steps-grid">
+                <!-- Step 1 -->
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3 class="step-title">Post a Job</h3>
+                    <p class="step-description">Describe your project and the skills you need. It's free and takes just a few minutes.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="step-title">Choose Freelancer</h3>
+                    <p class="step-description">Browse profiles, reviews, and portfolios. Chat with freelancers to find the perfect match.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="step-title">Get Work Done</h3>
+                    <p class="step-description">Collaborate easily and pay securely. Release payment when work is delivered and approved.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA SECTION ==================== -->
+    <section class="cta-section" id="become-seller">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to start earning?</h2>
+                <p class="cta-text">Join thousands of freelancers offering their skills to businesses worldwide. Set your own hours, choose your projects, and grow your career.</p>
+                <button class="btn-cta" id="becomeSellerBtn">Become a Seller</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- About Column -->
+                <div class="footer-column">
+                    <h4 class="footer-title">About KOKI</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press & News</a></li>
+                        <li><a href="#">Partnerships</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Categories Column -->
+                <div class="footer-column">
+                    <h4 class="footer-title">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Graphic Design</a></li>
+                        <li><a href="#">Programming & Tech</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                        <li><a href="#">Writing & Translation</a></li>
+                        <li><a href="#">Video & Animation</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Support Column -->
+                <div class="footer-column">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help & Support</a></li>
+                        <li><a href="#">Trust & Safety</a></li>
+                        <li><a href="#">Selling on KOKI</a></li>
+                        <li><a href="#">Buying on KOKI</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Community Column -->
+                <div class="footer-column">
+                    <h4 class="footer-title">Community</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Forum</a></li>
+                        <li><a href="#">Podcast</a></li>
+                        <li><a href="#">Affiliates</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-left">
+                    <span class="footer-logo">KOKI</span>
+                    <p class="copyright">© 2026 KOKI. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <!-- Social Media Links -->
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODALS ==================== -->
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeLoginModal" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2 class="modal-title">Sign In to KOKI</h2>
+            <form class="modal-form" id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn-submit">Sign In</button>
+            </form>
+            <p class="modal-footer-text">Don't have an account? <a href="#" id="switchToSignup">Join</a></p>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeSignupModal" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2 class="modal-title">Join KOKI</h2>
+            <form class="modal-form" id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" placeholder="Create a password" required>
+                </div>
+                <button type="submit" class="btn-submit">Join Now</button>
+            </form>
+            <p class="modal-footer-text">Already have an account? <a href="#" id="switchToLogin">Sign In</a></p>
+        </div>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
